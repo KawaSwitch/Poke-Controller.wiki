@@ -1,6 +1,9 @@
 現在扱えるPythonコマンド用のメソッド/クラスのリファレンス的なものです  
 追加要望や変更要望, 質問等あればIssueへお願いします  
 
+実際のコマンドの追加場所などの説明は[こちら](https://github.com/KawaSwitch/Poke-Controller/wiki/%E6%96%B0%E3%81%97%E3%81%84Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)    
+また, 書く際はVisual Studio CodeなどPythonの補完が利くエディタを使うことをお勧めします  
+
 # 通常メソッド
 ## pressButton  
 btn: 押下するボタン string型  
@@ -67,8 +70,6 @@ wait_time: 待つ時間[秒]
 <br>  
 <br>  
 
-実際のコマンドの追加場所などの説明は[こちら](https://github.com/KawaSwitch/Poke-Controller/wiki/%E6%96%B0%E3%81%97%E3%81%84Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)    
-また, 書く際はVisual Studio CodeなどPythonの補完が利くエディタを使うことをお勧めします  
 
 
 
