@@ -1,0 +1,33 @@
+Joystick.cにコードを書いて毎回makeして書き込んで...ああ失敗したもう一回書き換えて接続してmakeして書き込んで...  
+本物のプログラミング言語でこれをなくすのが目的です  
+pythonのコマンド作成について掲載していきます  
+分かりにくいと感じた方は是非Issueやコメントなどでご指摘お願いします  
+
+## 追加場所
+- 実際のマクロコード  
+Poke-Controller/PythonCommand.py  
+- ウィンドウ上でのコマンド名  
+Poke-Controller/Window.py  
+
+## 追加方法
+1. Poke-Controller/PythonCommand.pyのSampleクラスをコピペして別の位置に貼り付ける  
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how1.PNG)
+
+2. 貼り付けたクラス名を好きな名前に変更し, __init__メソッドの中のSampleも変更した名前にする
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how2.PNG)
+  
+3. Poke-Controller/Window.pyのGUIクラスの__init__メソッドの中のself.py_commandsへ  
+   PythonCommand.変更した名前('表示する名前')  
+   として追加する  
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how3.PNG)
+
+4. Poke-Controller/PythonCommand.pyの自分が作成したクラス内のdoメソッド内にコードを書いていく  
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how4.PNG)
+
+
+使える関数はボタンや移動(同時押し対応)で近いうちに画像処理にも対応予定です  
+関数のリファレンス的なものは[ここ]()に置きます  
+
+またpythonというプログラミング言語なので, 数回の部分的な繰り返しや画像処理の結果から分岐させたりなどもお手の物です  
+今現在はコードが少ないですがSyncとUnsyncコマンド以外もどんどん更新してリリースしていきます  
+作ったコードをプルリクエストで送ってもらうのは大歓迎です  
