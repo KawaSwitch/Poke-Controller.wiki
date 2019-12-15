@@ -5,20 +5,57 @@
 **他のOSをご使用の方は別途示す参考記事を見ながら進めてください**  
   
   
-必要なもの  
+## 必要なもの  
+- ハードウェア  
+  - ATMega16U2 / ATMega32U4 Board    
+  - USBシリアル変換アダプタ  
+  - 変換ケーブル 適宜もってなかったら
+  - ジャンパワイヤー 5本  
+  - キャプチャボード(画像認識処理による自動化がやりたいなら)  
+- ソフトウェア  
+  基本的に調べて出てくるもので大丈夫ですが一応自分がDLしたサイトを載せておきます
+  - WinAVR  
+    [ここ](https://ja.osdn.net/projects/sfnet_winavr/)の2010が入っているのとか  
+  - dfu-programmer  
+    [ここ](https://sourceforge.net/projects/dfu-programmer/files/dfu-programmer/0.7.0/)とか 0.7.0以上を推奨  
+  - Make for windows  
+    [ここ](https://qiita.com/tokikaze0604/items/e13c04192762f8d4ec85)を参考に Windows10でも大丈夫です  
+  
+上のハードウェアで自分が購入したものは以下の通りです  
+
+[ELEGOO Arduino Uno R3](https://www.amazon.co.jp/gp/product/B06Y5TBNQX)    
+リンクは完コピ製品らしいので気にする方はオリジナルを購入してください  
+A-AのUSBケーブルが付属です  
+
+[FTDI USBシリアル変換アダプター Rev.2](https://www.amazon.co.jp/gp/product/B01LVXGT04)  
+
+[AtoCのUSB変換アダプタ](https://www.amazon.co.jp/gp/product/B0791YX2D1)  
+携帯モードでもやりたいなら  
+
+[A-micro BのUSBケーブル](https://www.amazon.co.jp/gp/product/B01FVDERZE)  
+自分の買ったUSBシリアル変換アダプタがUSB micro Bだったのでそれに合わせて買いました  
+
+[WayinTop ブレボ/ジャンパワイヤーキット](https://www.amazon.co.jp/gp/product/B07WYYLS82)  
+dfuモードに入るのに1本, マイコンとUSBシリアル変換に4本使います  
+ついでにArduino触りたかったのでこれ買いましたがジャンパワイヤがメス-メス/メス-オス/オス-オスで十分な数入ってます  
+
+[I-O DATA USB-HDMI UVCキャプチャボード GV-HUCV](https://www.amazon.co.jp/gp/product/B07CZRHX2V)  
+画像認識での自動化がやりたい人はこのようなUVC対応のキャプボを用意(お値段結構します)  
+
+以下これらを用いて準備/実行を行います  
+分からないことがあったり詰まったりしたら遠慮なくIssue機能を使って質問してください!  
+
+## 用意したマイコンをSwitchのコントローラとして認識させよう  
 準備中  
 
-用意したマイコンをSwitchのコントローラとして認識させよう  
+## PCからシリアル通信でSwitchを動かす  
 準備中  
 
-PCからシリアル通信でSwitchを動かす  
+## 自分で新しいコマンド(Python)を作成する  
 準備中  
 
-自分で新しいコマンド(Python)を作成する  
+## コマンド作成How to  
 準備中  
 
-コマンド作成How to  
-準備中  
-
-画像認識処理を用いたコマンドを作成する  
+## 画像認識処理を用いたコマンドを作成する  
 準備中  
