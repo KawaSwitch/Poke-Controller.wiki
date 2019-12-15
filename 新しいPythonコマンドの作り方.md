@@ -21,12 +21,15 @@ Poke-Controller/Window.py
    として追加する  
 ![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how3.PNG)
 
+3'. (確認)ラジオボタンをPythonに切り換え, コンボボックスの中に作成したコードがある  
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_howto5.PNG)
+
 4. Poke-Controller/PythonCommand.pyの自分が作成したクラス内のdoメソッド内にコードを書いていく  
 ![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how4.PNG)
 
 
 使える関数はボタンや移動(同時押し対応)で近いうちに画像処理にも対応予定です  
-関数のリファレンス的なものは[ここ]()に置きます  
+関数のリファレンス的なものは[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89_%E4%BD%9C%E6%88%90How_to)に置きます  
 
 またpythonというプログラミング言語なので, 数回の部分的な繰り返しや画像処理の結果から分岐させたりなどもお手の物です  
 今現在はコードが少ないですがSyncとUnsyncコマンド以外もどんどん更新してリリースしていきます  
