@@ -19,8 +19,9 @@
   - dfu-programmer  
     [ここ](https://sourceforge.net/projects/dfu-programmer/files/dfu-programmer/0.7.0/)とか 0.7.0以上を推奨  
   - Make for windows  
-    [ここ](https://qiita.com/tokikaze0604/items/e13c04192762f8d4ec85)を参考に Windows10でも大丈夫です  
-  
+    [ここ](https://qiita.com/tokikaze0604/items/e13c04192762f8d4ec85)を参考に Windows10でも大丈夫です
+<br>
+
 上のハードウェアで自分が購入したものは以下の通りです  
 
 [ELEGOO Arduino Uno R3](https://www.amazon.co.jp/gp/product/B06Y5TBNQX)    
@@ -41,7 +42,8 @@ dfuモードに入るのに1本, マイコンとUSBシリアル変換に4本使�
 
 [I-O DATA USB-HDMI UVCキャプチャボード GV-HUCV](https://www.amazon.co.jp/gp/product/B07CZRHX2V)  
 画像認識での自動化がやりたい人はこのようなUVC対応のキャプボを用意(お値段結構します)  
-
+<br>
+<br>
 以下これらを用いて準備/実行を行います  
 分からないことがあったり詰まったりしたら遠慮なくIssue機能を使って質問してください!  
 
@@ -49,7 +51,7 @@ dfuモードに入るのに1本, マイコンとUSBシリアル変換に4本使�
 準備中  
 
 ## PCからシリアル通信でSwitchを動かす  
-準備中  
+[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/PC-%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3-Switch%E3%82%92%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99)
 
 ## 自分で新しいコマンド(Python)を作成する  
 準備中  
