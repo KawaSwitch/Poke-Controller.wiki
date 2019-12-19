@@ -4,9 +4,9 @@ pythonのコマンド作成について掲載していきます
 分かりにくいと感じた方は是非Issueやコメントなどでご指摘お願いします  
 
 ## 追加場所
-- 実際のマクロコード  
+- 実際のマクロコードの編集  
 Poke-Controller/PythonCommand.py  
-- ウィンドウ上でのコマンド名  
+- ウィンドウ上でのコマンド名の編集  
 Poke-Controller/Window.py  
 
 ## 追加方法
