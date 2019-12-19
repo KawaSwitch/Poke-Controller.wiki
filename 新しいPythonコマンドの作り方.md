@@ -32,5 +32,5 @@ Poke-Controller/Window.py
 関数のリファレンス的なものは[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89_%E4%BD%9C%E6%88%90How_to)に置きます  
 
 またpythonというプログラミング言語なので, 数回の部分的な繰り返しや画像処理の結果から分岐させたりなどもお手の物です  
-今現在はコードが少ないですがSyncとUnsyncコマンド以外もどんどん更新してリリースしていきます  
-作ったコードをプルリクエストで送ってもらうのは大歓迎です  
+今現在はコードが少ないですがどんどん更新してリリースしていきます  
+作ったコードを[プルリクエスト](https://github.com/KawaSwitch/Poke-Controller/pulls)で送ってもらうのは大歓迎です  
