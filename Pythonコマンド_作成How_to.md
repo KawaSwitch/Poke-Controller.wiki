@@ -5,54 +5,48 @@
 また, 書く際はVisual Studio CodeなどPythonの補完が利くエディタを使うことをお勧めします  
 
 # 通常メソッド
-## pressButton  
-btn: 押下するボタン string型  
-duration: 押下時間[秒]  
-wait_time: 押下後に待つ時間[秒]  
+## press  
+btn: 押下するボタン  
+duration: 押下時間[秒] デフォルトは0.1  
+wait: 押下後に待つ時間[秒] デフォルトは0.1  
 
-使用可能ボタン一覧(大文字/小文字区別なし)  
-A, B, X, Y, L, R, ZL, ZR, MINUS, PLUS, LCLICK, RCLICK, HOME, CAP  
-同時押しの際はスペースを空けて入力  
+使用可能ボタン一覧  
+`ボタン: A, B, X, Y, L, R, ZL, ZR, MINUS, PLUS, LCLICK, RCLICK, HOME, CAPTURE`  
+`方向: UP, RIGHT, DOWN, LEFT`  
 
-**使用例**  
-`self.pressButton('A', 0.1, 0.5)`  
+同時押しの際はリスト形式で入力  
+3つ以上方向を連ねて書いた場合は後に書いたものが優先されます  
+<br>  
+
+**ボタン押下 使用例**  
+`self.press(Button.A, 0.1, 0.5)`  
 Aボタンを0.1秒間押し, その後0.5秒間何もしない  
 
-`self.pressButton('A ZR', 1, 0.5)`  
+`self.press([Button.A, Button.ZR], 1, 0.5)`  
 AボタンとZRボタンを1秒間押し, その後0.5秒間何もしない  
 <br>  
   
-## pressDirection  
-dir: 押下する方向ボタン string型  
-duration: 押下時間[秒]  
-wait_time: 押下後に待つ時間[秒]  
 
-使用可能フォーマット(大文字/小文字区別なし)  
-'L|R' 'LEFT|RIGHT|UP|DOWN' 'LEFT|RIGHT|UP|DOWN'  
-3つ以上方向を連ねて書いた場合は後に書いたものが優先されます  
-
-**使用例**  
-`self.pressDirection('L UP', 5, 0.1)`  
+**方向ボタン押下 使用例**  
+`self.press(Button.UP, 5, 0.1)`  
 左スティックを上方向に5秒間倒し, その後0.1秒間何もしない  
 
-`self.pressDirection('R UP RIGHT', 3, 1)`  
-右スティックを右上方向に3秒間倒し, その後1秒間何もしない  
+`self.press([Button.RIGHT, Button.UP], 3, 1)`  
+左スティックを右上方向に3秒間倒し, その後1秒間何もしない  
 <br>  
 
-## pressButtonWithDirection  
-btn: 押下するボタン string型  
-dir: 押下する方向ボタン string型  
-duration: 押下時間[秒]  
-wait_time: 押下後に待つ時間[秒]  
+**ボタンと方向ボタンの同時押下 使用例**  
+`self.press([Button.A, Button.LEFT, Button.UP], 0.1, 2)`  
+左スティックを左上方向に倒しながらAボタンを0.1秒間押し, その後2秒間何もしない  
+<br>
 
-使用可能ボタン一覧・使用可能フォーマットは上2つの関数と同じ  
+duration, waitの時間は片方, もしくは両方とも設定せずにデフォルト値を使うことできます  
+**デフォルト値 使用例**  
+`self.press(Button.A, wait=2)`  
+Aボタンを0.1秒間(durationのデフォルト値)押し, その後2秒間何もしない  
 
-**使用例**  
-`self.pressButtonWithDirection('A', 'L UP', 0.1, 0.1)`  
-左スティックを上方向に倒しながらAボタンを0.1秒間押下し, その後0.1秒間何もしない  
-
-`self.pressButtonWithDirection('B ZR', 'R UP RIGHT', 3, 1)`  
-右スティックを右上方向に倒しながらBボタンとZRボタンを3秒間押下し, その後1秒間何もしない  
+`self.press(Button.B)`  
+Aボタンを0.1秒間(durationのデフォルト値)押し, その後0.1秒間(waitのデフォルト値)何もしない  
 <br>  
 
 
@@ -63,6 +57,35 @@ wait_time: 待つ時間[秒]
 `self.wait(3)`  
 3秒間何もしない  
 <br>  
+
+## hold, holdEnd
+btn: 押下するボタン  
+
+使用可能ボタン一覧は上の関数と同じ  
+指定のボタンをholdメソッド実行からholdEndメソッド実行まで押し続けます  
+ボタンを押しっぱなし/方向キーを倒しっぱなしにしながら他のボタンを押下したいときに使います  
+
+**使用例**  
+`self.hold(Button.UP)`  
+`self.wait(1)`  
+`self.press(Button.A)`  
+`self.wait(1)`  
+`self.holdEnd(Button.UP)`  
+上方向に倒しっぱなしにして1秒後にAボタンを押下し, その1秒後に上方向の入力を終わる  
+
+`self.hold([Button.UP, Button.RIGHT])`  
+`while True:` # pythonの繰り返し構文  
+&nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.A, wait=1)`  
+&nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.R, wait=1)`  
+右上方向に倒しっぱなしにして1秒ごとにAボタンとRボタンを交互に押下する  
+<br>  
+
+# 繰り返し機構
+
+
+
+<br>  
+
 
 # 画像認識系統
 まだ
