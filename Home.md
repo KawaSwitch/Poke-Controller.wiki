@@ -48,7 +48,7 @@ dfuモードに入るのに1本, マイコンとUSBシリアル変換に4本使�
 分からないことがあったり詰まったりしたら遠慮なくIssue機能を使って質問してください!  
 
 ## 用意したマイコンをSwitchのコントローラとして認識させよう  
-[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%81%A8USB%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%8D%E8%AD%98%E3%81%95%E3%81%9BSwitch%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B)  
+[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92USB%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%8D%E8%AD%98%E3%81%95%E3%81%9BSwitch%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B)  
 
 ## PCからシリアル通信でSwitchを動かす  
 [ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/PC-%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3-Switch%E3%82%92%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99)
