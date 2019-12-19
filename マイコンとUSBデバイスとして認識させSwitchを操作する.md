@@ -1,6 +1,10 @@
 [ここ](https://github.com/KawaSwitch/Poke-Controller/wiki)の環境での説明を行います  
 OSや機材が違う方は適宜読み替えてください  
 私が答えれる範囲であればIssueへ投稿してくだされば回答します  
+
+**別環境  例**  
+MAC OS: [macOSでArduino UNO R3にDFUモードでプログラムを書き込む(酢ろぐ！ 様)](https://blog.ch3cooh.jp/entry/arduino/flash_to_atmega16u2)  
+(最終アクセス: 2019/12/19)  
 <br>  
 
 ## 初めに: DFUモードに入るの怖い
