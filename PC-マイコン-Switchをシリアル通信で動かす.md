@@ -3,7 +3,7 @@ PCからマイコンを経由してSwitchを動かすためのシリアル通信
 
 ## 下準備  
 [ここ](https://github.com/KawaSwitch/Poke-Controller/wiki)で必要なものをそろえる  
-[ここ]()でマイコンをUSBデバイスとして認識させる
+[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92USB%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%8D%E8%AD%98%E3%81%95%E3%81%9BSwitch%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B)でマイコンをUSBデバイスとして認識させる
 
 ## 繋ぎ方
 次の画像のようにジャンパワイヤを使ってArduinoとシリアル変換アダプタを繋げる  
@@ -39,15 +39,18 @@ Windows系でシリアル通信を行う際にはCOM番号という識別番号�
 
 ## Poke-ControllerのCOM Portへ設定する
 先ほど確認したCOM番号を実行したウィンドウ内の"COM Port"欄に入力します  
-入力を終えたらすぐ右側の"Reload Port"ボタンを押してください
+入力を終えたらすぐ右側の"Reload Port"ボタンを押してください  
+
+COM番号が設定され"COM Port [number] connected successfully"と出ればOKです  
+この値は設定が成功された後, Exitボタンもしくはウィンドウのバツボタンで閉じた際に記憶されます  
+
+<br>  
 
 COM番号が違う場合やそもそも接続していない場合に実行した際は,  
-次の画像のようにログに"COM Port: can't be established"のようなメッセージが出ます
+次の画像のようにログに"COM Port: can't be established"のようなメッセージが出ます  
 
-![not_connected](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/com_disconnected.PNG)
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/com_disconnected.PNG)
 
-この作業を毎回行いたくない場合は  
-Poke-Controller/Window.py  
-の最初らへんにある  
-DEFAULT_COM_PORT = 3  
-の3の部分を自分が調べた番号へ変更してください  
+<br>  
+
+不明な点があればお気軽に [Issue](https://github.com/KawaSwitch/Poke-Controller/issues) まで
