@@ -27,10 +27,12 @@ Poke-Controller/Window.py
 4. Poke-Controller/PythonCommand.pyの自分が作成したクラス内のdoメソッド内にコードを書いていく  
 ![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how4.PNG)
 
+<br>  
 
-使える関数はボタンや移動(同時押し対応)で近いうちに画像処理にも対応予定です  
+使える関数はボタン/移動(同時押し対応)や画像認識などです  
 関数のリファレンス的なものは[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89_%E4%BD%9C%E6%88%90How_to)に置きます  
 
 またpythonというプログラミング言語なので, 数回の部分的な繰り返しや画像処理の結果から分岐させたりなどもお手の物です  
 今現在はコードが少ないですがどんどん更新してリリースしていきます  
 作ったコードを[プルリクエスト](https://github.com/KawaSwitch/Poke-Controller/pulls)で送ってもらうのは大歓迎です  
+要望があれば[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)などへお願いします  
