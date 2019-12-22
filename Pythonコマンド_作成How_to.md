@@ -109,11 +109,21 @@ use_gray: 処理をグレースケールで行う  デフォルトではTrue
 グレースケールで行った方が処理が速いので色の差を気にする必要が無ければuse_grayはTrueにしてください  
 より詳しい使い方, テンプレートマッチングの説明は[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98%E3%81%A8%E3%81%AF)で  
 
+探索するテンプレート画像は  
+PokeController/SerialController/Template/  
+へ置いてください  
+
 **使用例**  
 `if self.isContainTemplate('dougu_to_bag.png', 0.7)`  
 &nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.A, wait=1)`  
 どうぐを手に入れたらAボタンを押して, 1秒間待機  
-'dougu_to_bag.png'はSerialController/Template/にデフォルトで置いてる「どうぐポケットに しまった」の画像  
+'dougu_to_bag.png'は「どうぐポケットに しまった」の画像とする  
+
+`if not self.isContainTemplate('normal_Skwovet_hatching.png', 0.7, True)`  
+&nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.A, wait=1)`  
+&nbsp;&nbsp;&nbsp;&nbsp;`self.finish()`  
+通常色のホシガリスでなかったら(=色違い)だったらAボタンを押して1秒間待機したあと終了する  
+'normal_Skwovet_hatching.png'は通常色のホシガリスの孵化画像とする  
  
 <br>  
 
