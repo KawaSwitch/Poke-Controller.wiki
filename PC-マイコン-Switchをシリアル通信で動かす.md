@@ -12,18 +12,18 @@ PCからマイコンを経由してSwitchを動かすためのシリアル通信
 ![シリアル変換アダプタ 接続状況](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/arduino_serial_connection.JPG)
 
 **ジャンパワイヤの接続**  
-自分の購入したものだとすべてメス-メス  
-[画像中のジャンパワイヤの色] Arduino側-ジャンパワイヤ側  
-[赤]5V - VCC  
 [黒]GND - GND  
 [橙]TX→1 - TX  
-[黄]RX←0 - RX (今回は必要ないが一応)  
+
+画像中では挿しているが必要なかったもの  
+[赤]5V - VCC  (USBから給電されるので要らない)  
+[黄]RX←0 - RX (Switch → PCは通信しないので要らない)  
 
 ちなみに白いジャンパワイヤはdfuモードに入るためのものなので今回は関係ないです  
 
 ## COM番号の確認
 Windows系でシリアル通信を行う際にはCOM番号という識別番号が必要です  
-環境によってばらばらなので次の手順で確認しましょう  
+次の手順で確認しましょう  
 
 1. USBシリアル変換アダプタを繋げた状態のArduinoをPCと接続  
 自分の環境で言えばPC-(USB A-microBケーブル)-シリアル変換アダプタ-Arduino  
