@@ -28,7 +28,9 @@
 リンクは完コピ製品らしいので気にする方はオリジナルを購入してください  
 A-AのUSBケーブルが付属です  
 
-[FTDI USBシリアル変換アダプター Rev.2](https://www.amazon.co.jp/gp/product/B01LVXGT04)  
+[FTDI USBシリアル変換アダプター Rev.2 Amazon](https://www.amazon.co.jp/gp/product/B01LVXGT04)  
+[FTDI USBシリアル変換アダプター Rev.2 スイッチサイエンス](https://www.switch-science.com/catalog/2782/)  
+品切れ起こしてることがあるのでAmazon経由とスイッチサイエンス直接両方のリンクを貼っておきます  
 
 [AtoCのUSB変換アダプタ](https://www.amazon.co.jp/gp/product/B0791YX2D1)  
 携帯モードでもやりたいなら  
@@ -63,4 +65,4 @@ dfuモードに入るのに1本, マイコンとUSBシリアル変換に4本使�
 [ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89_%E4%BD%9C%E6%88%90How_to)  
 
 ## 画像認識処理を用いたコマンドを作成する  
-準備中  
+[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98%E3%81%A8%E3%81%AF)  
