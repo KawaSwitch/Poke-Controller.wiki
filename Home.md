@@ -24,12 +24,14 @@
 
 上のハードウェアで自分が購入したものは以下の通りです  
 
-[ELEGOO Arduino Uno R3](https://www.amazon.co.jp/gp/product/B06Y5TBNQX)    
-リンクは完コピ製品らしいので気にする方はオリジナルを購入してください  
+[ELEGOO Arduino Uno R3 (Amazon)](https://www.amazon.co.jp/gp/product/B06Y5TBNQX)  
+[Arduino Uno R3 (スイッチサイエンス)](https://www.switch-science.com/catalog/789/)  
+上は完コピ製品らしいので気にする方はオリジナルを購入してください  
+下はオリジナルで少し高いですが永久保証で無料交換可能なので好きな方を選んでください  
 A-AのUSBケーブルが付属です  
 
-[FTDI USBシリアル変換アダプター Rev.2 Amazon](https://www.amazon.co.jp/gp/product/B01LVXGT04)  
-[FTDI USBシリアル変換アダプター Rev.2 スイッチサイエンス](https://www.switch-science.com/catalog/2782/)  
+[FTDI USBシリアル変換アダプター Rev.2 (Amazon)](https://www.amazon.co.jp/gp/product/B01LVXGT04)  
+[FTDI USBシリアル変換アダプター Rev.2 (スイッチサイエンス)](https://www.switch-science.com/catalog/2782/)  
 品切れ起こしてることがあるのでAmazon経由とスイッチサイエンス直接両方のリンクを貼っておきます  
 
 [AtoCのUSB変換アダプタ](https://www.amazon.co.jp/gp/product/B0791YX2D1)  
