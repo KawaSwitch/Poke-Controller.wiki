@@ -28,7 +28,7 @@
 [Arduino Uno R3 (スイッチサイエンス)](https://www.switch-science.com/catalog/789/)  
 上は完コピ製品らしいので気にする方はオリジナルを購入してください  
 下はオリジナルで少し高いですが永久保証で無料交換可能なので好きな方を選んでください  
-A-AのUSBケーブルが付属です  
+Amazonの方はA-BのUSBケーブルが付属です  
 
 [FTDI USBシリアル変換アダプター Rev.2 (Amazon)](https://www.amazon.co.jp/gp/product/B01LVXGT04)  
 [FTDI USBシリアル変換アダプター Rev.2 (スイッチサイエンス)](https://www.switch-science.com/catalog/2782/)  
