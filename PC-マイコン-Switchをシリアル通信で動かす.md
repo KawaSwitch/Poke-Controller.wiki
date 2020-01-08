@@ -12,12 +12,12 @@ PCからマイコンを経由してSwitchを動かすためのシリアル通信
 ![シリアル変換アダプタ 接続状況](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/arduino_serial_connection.JPG)
 
 **ジャンパワイヤの接続**  
-[黒]GND - GND  
-[橙]TX→1 - TX  
+[青]GND - GND  
+[紫]TX→1 - TX  
 
-画像中では挿しているが必要なかったもの  
-[赤]5V - VCC  (USBから給電されるので要らない)  
-[黄]RX←0 - RX (Switch → PCは通信しないので要らない)  
+以下は必要ありません  
+5V - VCC  (USBから給電されるので要らない)  
+RX←0 - RX (Switch → PCは通信しないので要らない)  
 
 ちなみに白いジャンパワイヤはdfuモードに入るためのものなので今回は関係ないです  
 
