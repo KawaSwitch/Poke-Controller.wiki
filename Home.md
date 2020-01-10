@@ -14,7 +14,6 @@
   - キャプチャボード(画像認識処理による自動化がやりたいなら)  
 - ソフトウェア  
   基本的に調べて出てくるもので大丈夫ですが一応自分がDLしたサイトを載せておきます
-  - python 3.6以上
   - WinAVR  
     [ここ](https://ja.osdn.net/projects/sfnet_winavr/)の2010が入っているのとか  
   - dfu-programmer  
