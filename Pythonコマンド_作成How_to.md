@@ -7,7 +7,7 @@
 
 # 通常メソッド
 ## press  
-btn: 押下するボタン  
+buttons: 押下するボタン  
 duration: 押下時間[秒] デフォルトは0.1  
 wait: 押下後に待つ時間[秒] デフォルトは0.1  
 
@@ -69,7 +69,7 @@ wait_time: 待つ時間[秒]
 <br>  
 
 ## hold, holdEnd
-btn: 押下するボタン  
+buttons: ホールド/ホールド解除するボタン  
 
 使用可能ボタン一覧は上の関数と同じ  
 指定のボタンをholdメソッド実行からholdEndメソッド実行まで押し続けます  
@@ -97,7 +97,7 @@ btn: 押下するボタン
 
 
 # 画像認識系統
-以下の画像認識系の関数を使うにはPythonCommandを継承したImageProcPythonCommandを継承  
+以下の画像認識系の関数を使うにはPythonCommandを継承したImageProcPythonCommandを継承してください  
 
 ## isContainTemplate
 template_path: 探すテンプレート画像のパス(拡張子を含む画像名)  
@@ -130,12 +130,25 @@ PokeController/SerialController/Template/
 
 # ユーティリティ
 
-この関数を使うにはPythonCommandを継承したRankGlitchPythonCommandを継承  
+## pressRep
+buttons: 押下するボタン  
+repeat: 繰り返し回数
+duration: 押下時間[秒] デフォルトは0.1  
+interval: 次の押下までの時間[秒] デフォルトは0.1  
+wait: 押下後に待つ時間[秒] デフォルトは0.1  
+
+連続でボタンを押す流れを関数化したものです  
+
+**使用例**  
+`self.pressRep(Button.B, 5, interval=2)`  
+Bボタンを2秒ごとに5回押下する  
+
 ## timeLeap
 is_go_back: 時を渡ったあと時間を戻す デフォルトはTrue  
 &nbsp;&nbsp;True: 時渡りで時間を戻す  
 &nbsp;&nbsp;False: 時渡りで日にちを上げる  
 
+この関数を使うにはPythonCommandを継承したRankGlitchPythonCommandを継承してください  
 時渡りを行うための流れを関数化したものです  
 
 **使用例**  
