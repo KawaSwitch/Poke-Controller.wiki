@@ -4,7 +4,7 @@
 2020/01/09 **v1.0-alpha**  
 
 # What's coming next
-## v1.0
+## v1.0 ~
 pre-Release +  
 卵自動孵化 画像認識  
 コマンドのオプション機能  
