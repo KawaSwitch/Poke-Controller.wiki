@@ -19,7 +19,11 @@ Poke-Controller/Window.py
 3. Poke-Controller/Window.pyのGUIクラスの__init__メソッドの中のself.py_commandsへ  
    PythonCommand.変更した名前('表示する名前')  
    として追加する  
-![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how3.PNG)
+   ![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_how3.PNG)
+
+   ※ver1.0-beta以降は追加場所を変更しています  
+   PythonCommand.pyのSampleクラスの下にあるcommandsに追加してください  
+   画像は後日アップロードして貼ります  
 
 3'. (確認)ラジオボタンをPythonに切り換え, コンボボックスの中に作成したコードがある  
 ![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/py_command_howto5.PNG)
