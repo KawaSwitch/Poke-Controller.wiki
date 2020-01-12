@@ -8,6 +8,8 @@ pythonのコマンド作成について掲載していきます
 Poke-Controller/PythonCommand.py  
 - ウィンドウ上でのコマンド名の編集  
 Poke-Controller/Window.py  
+ 
+※ver1.0-alphaより後のバージョンではPythonCommand.pyの方に統一  
 
 ## 追加方法
 1. Poke-Controller/PythonCommand.pyのSampleクラスをコピペして別の位置に貼り付ける  
