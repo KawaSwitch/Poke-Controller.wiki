@@ -14,10 +14,10 @@ wait: 押下後に待つ時間[秒] デフォルトは0.1
 使用可能ボタン一覧  
 `ボタン: A, B, X, Y, L, R, ZL, ZR, MINUS, PLUS, LCLICK, RCLICK, HOME, CAPTURE`  
 `方向: Directionクラス`  
-&nbsp;&nbsp;&nbsp;&nbsp;`4方向: Direction.UP/RIGHT/DOWN/LEFT, Direction.R_UP/R_RIGHT/R_DOWN/R_RIGHT`  
+&nbsp;&nbsp;&nbsp;&nbsp;`8方向: Direction.UP/RIGHT/DOWN/LEFT/UP_RIGHT/DOWN_RIGHT/DOWN_LEFT/UP_LEFT, Direction.R_UP/...`  
 &nbsp;&nbsp;&nbsp;&nbsp;`任意方向: Direction(Stick.LEFT/Stick.RIGHT, '角度'[°])`  
 
-同時押しの際はリスト形式で入力  
+ボタン複数押下や左右スティック同時押しの際はリスト形式で入力  
 <br>  
 
 **ボタン押下 使用例**  
@@ -33,7 +33,7 @@ AボタンとZRボタンを1秒間押し, その後0.5秒間何もしない
 `self.press(Direction.UP, 5, 0.1)`  
 左スティックを上方向に5秒間倒し, その後0.1秒間何もしない  
 
-`self.press([Direction.RIGHT, Direction.UP], 3, 1)`  
+`self.press(Direction.UP_RIGHT, 3, 1)`  
 左スティックを右上方向に3秒間倒し, その後1秒間何もしない  
 <br>  
 
@@ -46,7 +46,7 @@ Aボタンを押しながら左スティックを120°, 右スティックを-30
 <br>  
 
 **ボタンと方向ボタンの同時押下 使用例**  
-`self.press([Button.A, Direction.LEFT, Direction.UP], 0.1, 2)`  
+`self.press([Button.A, Direction.UP_LEFT], 0.1, 2)`  
 左スティックを左上方向に倒しながらAボタンを0.1秒間押し, その後2秒間何もしない  
 <br>
 
@@ -83,7 +83,7 @@ buttons: ホールド/ホールド解除するボタン
 `self.holdEnd(Direction.UP)`  
 上方向に倒しっぱなしにして1秒後にAボタンを押下し, その1秒後に上方向の入力を終わる  
 
-`self.hold([Direction.UP, Direction.RIGHT])`  
+`self.hold(Direction.UP_RIGHT)`  
 `while True:` # pythonの繰り返し構文  
 &nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.A, wait=1)`  
 &nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.R, wait=1)`  
