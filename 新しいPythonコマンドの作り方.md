@@ -1,15 +1,13 @@
 Joystick.cにコードを書いて毎回makeして書き込んで...ああ失敗したもう一回書き換えて接続してmakeして書き込んで...  
-本物のプログラミング言語でこれをなくすのが目的です  
+シリアル通信+python言語を用いてこれをなくすのが目的です  
 pythonのコマンド作成について掲載していきます  
-分かりにくいと感じた方は是非Issueやコメントなどでご指摘お願いします  
+分かりにくいと感じた方は是非[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)でご指摘お願いします  
 
 ## 追加場所
-- 実際のマクロコードの編集  
+- 実際のマクロコードの編集/ウィンドウ上でのコマンド名の編集  
 Poke-Controller/SerialController/PythonCommand.py  
-- ウィンドウ上でのコマンド名の編集  
+- ウィンドウ上でのコマンド名の編集（※ver1.0-alphaのみ）  
 Poke-Controller/SerialController/Window.py  
- 
-※ver1.0-alphaより後のバージョンではPythonCommand.pyの方に統一  
 
 ## 追加方法
 1. PythonCommand.pyのSampleクラスをコピペして別の位置に貼り付ける  
