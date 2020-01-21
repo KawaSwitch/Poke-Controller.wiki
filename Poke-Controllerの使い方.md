@@ -57,6 +57,8 @@ Anaconda Promptを開いたまま次のように実行しすべてインスト�
 `pip install pynput` (pynput)  
 `conda install pyserial` (pyserial)  
 `conda install Pillow` (PIL)  
+
+Windowsのみ  
 `conda install -c pythonnet pythonnet` (pythonnet)  
 <br>
 
