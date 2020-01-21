@@ -123,9 +123,13 @@ Poke-Controller/SerialControllerまで移動
   現在は以上の設定値のみ  
 
 - コントローラ機能  
+  - キーボードのコントローラ化  
+    "Use Keyboard"チェックボックスのオン/オフで切り替え  
+    オンの時には[Readme.md](https://github.com/KawaSwitch/Poke-Controller/blob/master/README.md)の"コントローラ"欄に記述したキーバインドでのSwitchの操作が可能  
+
+  - コントローラGUIの表示  
   "Controller"ボタン押下でコントローラ画面が開き, ボタン操作でSwitchの操作ができます  
-  またこの画面を開いてフォーカスがある状態では, キーボードでの操作が可能です  
-  キーバインドは[Readme.md](https://github.com/KawaSwitch/Poke-Controller/blob/master/README.md)の"コントローラ"欄に記述しています  
+  現在はGUIでのスティック入力の長押しには対応していません  
 
 - コマンド実行機能  
   あらかじめ用意されたコマンドor自分で追加したコマンドを選択して実行できます  
