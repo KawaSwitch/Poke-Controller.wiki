@@ -10,8 +10,8 @@
   - ATMega16U2 / ATMega32U4 Board    
   - USBシリアル変換アダプタ  
   - 変換ケーブル 適宜もってなかったら
-  - ジャンパワイヤー 3本  
-  - キャプチャボード(画像認識処理による自動化がやりたいなら)  
+  - ジャンパワイヤー 3本（オス-オス 2本, メスーメス1本）  
+  - キャプチャボード（画像認識処理による自動化がやりたいなら)  
 - ソフトウェア  
   基本的に調べて出てくるもので大丈夫ですが一応自分がDLしたサイトを載せておきます
   - WinAVR  
@@ -41,7 +41,7 @@ Amazonの方はA-BのUSBケーブルが付属です
 自分の買ったUSBシリアル変換アダプタがUSB micro Bだったのでそれに合わせて買いました  
 
 [WayinTop ブレボ/ジャンパワイヤーキット](https://www.amazon.co.jp/gp/product/B07WYYLS82)  
-dfuモードに入るのに1本, マイコンとUSBシリアル変換に4本使います  
+dfuモードに入るのに1本, マイコンとUSBシリアル変換に2本使います  
 ついでにArduino触りたかったのでこれ買いましたがジャンパワイヤがメス-メス/メス-オス/オス-オスで十分な数入ってます  
 
 [I-O DATA USB-HDMI UVCキャプチャボード GV-HUCV](https://www.amazon.co.jp/gp/product/B07CZRHX2V)  
@@ -49,16 +49,16 @@ dfuモードに入るのに1本, マイコンとUSBシリアル変換に4本使�
 <br>
 <br>
 以下これらを用いて準備/実行を行います  
-分からないことがあったり詰まったりしたら遠慮なくIssue機能を使って質問してください!  
+分からないことがあったり詰まったりしたら遠慮なく[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)機能を使って質問してください!  
 
 ## 用意したマイコンをSwitchのコントローラとして認識させよう  
 [ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92USB%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%8D%E8%AD%98%E3%81%95%E3%81%9BSwitch%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B) ← 準備途中  
 
 ## PCからシリアル通信でSwitchを動かす  
-[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/PC-%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3-Switch%E3%82%92%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99)
+[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/PC-%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3-Switch%E3%82%92%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99)  
 
 ## Poke-Controllerを使ってみる
-[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Poke-Controller%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9) ← 準備中 
+[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Poke-Controller%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 
 ## 自分で新しいコマンド(Python)を作成する  
 [ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E6%96%B0%E3%81%97%E3%81%84Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)  
