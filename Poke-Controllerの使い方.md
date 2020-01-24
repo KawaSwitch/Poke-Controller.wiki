@@ -62,7 +62,13 @@ Windowsのみ
 `conda install -c pythonnet pythonnet` (pythonnet)  
 <br>
 
-## 4. Poke-Controllerを実行する
+## 4. マイコンをUSBデバイス化する  
+用意したマイコンをSwitchのコントローラとして認識させます  
+別途記事を用意していますのでこちらを参考に進めてください  
+[マイコンをUSBデバイスとして設定する](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92USB%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)  
+<br>
+
+## 5. Poke-Controllerを実行する
 Window.pyというファイルを実行することでウィンドウが開きます  
 
 `cd [Poke-Controllerまでのパス]\Poke-Controller\SerialController`  
