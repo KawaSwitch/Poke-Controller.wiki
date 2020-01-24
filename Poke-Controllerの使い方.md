@@ -65,7 +65,7 @@ Windowsのみ
 ## 4. マイコンをUSBデバイス化する  
 用意したマイコンをSwitchのコントローラとして認識させます  
 別途記事を用意していますのでこちらを参考に進めてください  
-[マイコンをUSBデバイスとして設定する](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92USB%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)  
+→ [マイコンをUSBデバイスとして設定する](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92USB%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)  
 <br>
 
 ## 5. Poke-Controllerを実行する
@@ -83,6 +83,15 @@ Poke-Controller/SerialControllerまで移動
 **Ubuntu 18.04 LTS 例**  
 ![on_ubuntu](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/on_ubuntu.PNG)
 
+<br>
+
+## 6. シリアル通信の設定を行う  
+PC側のCOMポート番号の確認をし, Poke-Controller側へ番号を設定する必要があります  
+こちらの記事で説明していますので参照して設定を行ってください  
+→ [Switchをシリアル通信で動かす](https://github.com/KawaSwitch/Poke-Controller/wiki/PC-%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3-Switch%E3%82%92%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99)  
+
+コマンドの実行やキーボードでの操作(Controller内の"Use Keyboard"にチェック)で動作確認をしてください  
+その他機能, および使い方は下記の「各種機能」にて説明しています  
 <br>
 
 # 各種機能
@@ -147,6 +156,7 @@ Poke-Controller/SerialControllerまで移動
 
   - Python実行  
     Pythonでシリアル通信用に書かれたコマンドを実行  
+    デフォルトのコマンドの概要は[こちら](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%81%AE%E5%AE%9F%E8%A3%85%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89(%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1-Python))  
     コマンドの追加方法などは[こちら](https://github.com/KawaSwitch/Poke-Controller/wiki/%E6%96%B0%E3%81%97%E3%81%84Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)に記載しています  
 
   - Utility実行  
