@@ -6,20 +6,25 @@ Poke-Controllerを使用する上での代表的なQ&Aをまとめました
 
 # Q&A
 ## 推奨スペックは？
-開発PCと動作検証PC(ノートPC)で試した動作スペック表を記載します  
+開発PCと動作検証PC(ノートPC)で試した画像処理込みの動作スペック表を記載します  
 あくまで参考程度にご確認ください  
 
 | -- | 推奨スペック | 最低保証動作スペック | 
 | -- | -- | -- | 
-| OS | Windows 10 / Ubuntu 18.04 LTS | Windows 10 ※1 |
+| OS | Windows 10 / Ubuntu 18.04 LTS | Windows 10  ※1 |
 | CPU | Intel(R) Core(TM) i7-6700 @3.4GHz 4コア | 〃 i5-6200U @2.3GHz 2コア |
 | メモリ | 16GB | 8GB |
-| ビデオカード | NVidia Quadro M2000 ※2 | Intel(R) HD Graphics 520 |
-|  |  |  |
+| ビデオカード | NVidia Quadro M2000  ※2 | Intel(R) HD Graphics 520 (オンボード) |
 
 またパッケージ等をインストールするためのディスクの空き容量も必要です  
+
 ※1 現在, Mac OSでは動作未確認です  
 ※2 [ベンチマーク](https://gadgedge.com/gpu)によればGeForce GTX 480, 590程度  
+<br>
+
+## ソフトウェアでキャプボの映像を取り込んだ時に真っ暗になる  
+取り込み解像度が1280×720でないと映らないバグがあります  
+[Issue #5](https://github.com/KawaSwitch/Poke-Controller/issues/5)を参照してみてください  
 <br>
 
 ## マイコン挿入直後の1回目の入力が反映されない  
