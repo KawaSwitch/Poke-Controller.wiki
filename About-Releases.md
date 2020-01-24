@@ -2,8 +2,7 @@
 2020/01/09 **v1.0-alpha**  
 2020/01/24 **v1.0-beta**
 
-# Features  
-See [Release Page](https://github.com/KawaSwitch/Poke-Controller/releases)  
+See details at [Release Page](https://github.com/KawaSwitch/Poke-Controller/releases)   
 追加要望やバグ報告等は[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)へお願いします  
 
 # Future Releases
