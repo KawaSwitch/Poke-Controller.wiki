@@ -28,7 +28,7 @@
 
 [ELEGOO Arduino Uno R3 (Amazon)](https://www.amazon.co.jp/gp/product/B06Y5TBNQX)  
 [Arduino Uno R3 (スイッチサイエンス)](https://www.switch-science.com/catalog/789/)  
-上は完コピ製品らしいので気にする方はオリジナルを購入してください  
+上は完コピ製品らしいので(+在庫切れやすい)気にする方はオリジナルを購入してください  
 下はオリジナルで少し高いですが永久保証で無料交換可能なので好きな方を選んでください  
 Amazonの方はA-BのUSBケーブルが付属です  
 
