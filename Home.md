@@ -28,9 +28,9 @@
 
 [ELEGOO Arduino Uno R3 (Amazon)](https://www.amazon.co.jp/gp/product/B06Y5TBNQX)  
 [Arduino Uno R3 (スイッチサイエンス)](https://www.switch-science.com/catalog/789/)  
-上は完コピ製品らしいので(+在庫切れやすい)気にする方はオリジナルを購入してください  
+上は完コピ製品で安いですが在庫が切れやすいです(A-BのUSBケーブルが付属)  
 下はオリジナルで少し高いですが永久保証で無料交換可能なので好きな方を選んでください  
-Amazonの方はA-BのUSBケーブルが付属です  
+ただしオリジナルはA-BのUSBケーブルがついていないので別途購入してください  
 
 [FTDI USBシリアル変換アダプター Rev.2 (Amazon)](https://www.amazon.co.jp/gp/product/B01LVXGT04)  
 [FTDI USBシリアル変換アダプター Rev.2 (スイッチサイエンス)](https://www.switch-science.com/catalog/2782/)  
@@ -40,6 +40,7 @@ Amazonの方はA-BのUSBケーブルが付属です
 携帯モードでもやりたいなら  
 
 [A-micro BのUSBケーブル](https://www.amazon.co.jp/gp/product/B01FVDERZE)  
+PC-シリアル変換アダプタの接続用ケーブル  
 自分の買ったUSBシリアル変換アダプタがUSB micro Bだったのでそれに合わせて買いました  
 
 [WayinTop ブレボ/ジャンパワイヤーキット](https://www.amazon.co.jp/gp/product/B07WYYLS82)  
