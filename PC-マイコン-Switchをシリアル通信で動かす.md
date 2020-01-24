@@ -3,7 +3,7 @@ PCからマイコンを経由してSwitchを動かすためのシリアル通信
 
 ## 下準備  
 [ここ](https://github.com/KawaSwitch/Poke-Controller/wiki)で必要なものをそろえる  
-[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92USB%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%8D%E8%AD%98%E3%81%95%E3%81%9BSwitch%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B)でマイコンをUSBデバイスとして認識させる
+[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Poke-Controller%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)でPoke-Controllerを導入しておく  
 
 ## 繋ぎ方
 次の画像のようにジャンパワイヤを使ってArduinoとシリアル変換アダプタを繋げる  
