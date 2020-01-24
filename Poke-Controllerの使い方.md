@@ -90,8 +90,14 @@ PC側のCOMポート番号の確認をし, Poke-Controller側へ番号を設定�
 こちらの記事で説明していますので参照して設定を行ってください  
 → [Switchをシリアル通信で動かす](https://github.com/KawaSwitch/Poke-Controller/wiki/PC-%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3-Switch%E3%82%92%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99)  
 
-コマンドの実行やキーボードでの操作(Controller内の"Use Keyboard"にチェック)で動作確認をしてください  
-その他機能, および使い方は下記の「各種機能」にて説明しています  
+コマンドの実行やキーボードでのコントローラ操作で動作確認をしてください  
+これらを含めた機能の概要は下記の「各種機能」にて説明しています  
+<br>
+
+# 使用上で困ったら
+いくつか代表的なQ&Aは[こちら](https://github.com/KawaSwitch/Poke-Controller/wiki/Q&A)  
+[解決済みIssue](https://github.com/KawaSwitch/Poke-Controller/issues?q=is%3Aissue+is%3Aclosed)も参考にしてみてください  
+それでも分からなければ[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)へ投稿してください  
 <br>
 
 # 各種機能
@@ -169,4 +175,4 @@ PC側のCOMポート番号の確認をし, Poke-Controller側へ番号を設定�
 <br>
 
 追加や変更があった場合はこちらも編集しますのでご了承ください  
-疑問点やここに記載の仕様と異なる点, また追加/変更要望などあればお気軽に[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)までお願いします  
+疑問点や記載の仕様と異なる点, また追加/変更要望などあればお気軽に[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)までお願いします  
