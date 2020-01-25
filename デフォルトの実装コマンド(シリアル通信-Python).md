@@ -8,7 +8,7 @@
 **初回のマイコン差し込み時は何かボタンを押すなどしてコントローラ認識を行ってください**  
 <br>
 
-# 雛形
+# Template
 ## コマンド名
 コマンドの簡単な説明と代表的な画像を1枚  
 プルリクエストであれば製作者とプルリク番号を併記  
@@ -24,7 +24,7 @@
 コマンドで行う具体的な動作と詳細な使い方  
 <br>
 
-# 画像認識なし/任意 コマンド
+# 画像認識 なし/任意 コマンド
 キャプチャボードなし: 画像認識なしで実行  
 キャプチャボードあり: 画像認識ありのコードとして実行  
 画像認識へ移行するかどうかはコマンドの実装によって異なります  
@@ -33,7 +33,7 @@
 <details>
 <summary>A連打</summary>
 
-### A連打
+## A連打
 Aボタンを等間隔で押下します  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/mash_a.PNG" width="720">
 
@@ -76,7 +76,7 @@ Aを数回連打した後にBを押下します
 <details>
 <summary>自動逃がし/自動リリース</summary>
 
-### 自動リリース
+## 自動リリース
 1ボックス全てのポケモンを逃がします  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/auto_release.PNG" width="720">
 
@@ -101,7 +101,7 @@ Aを数回連打した後にBを押下します
 <details>
 <summary>（ランクマッチバグ使用）無限ワット取得 自動化</summary>
 
-### 無限ワット(ランクマ)
+## 無限ワット(ランクマ)
 ランクマッチバグを使用してワットを自動で取得します    
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/inifinity_watt_automation.PNG" width="720">
 
@@ -123,7 +123,7 @@ Switch側の本体設定で「インターネットで時間を合わせる」�
 <details>
 <summary>（ランクマッチバグ使用）無限IDくじ 自動化</summary>
 
-### 無限IDくじ(ランクマ)
+## 無限IDくじ(ランクマ)
 ランクマッチバグを使用してポケモンセンターのロトミのIDくじ引きを無限に行います  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/auto_idLottery.PNG" width="720">
 
@@ -143,7 +143,7 @@ IDくじ引く→時渡り→IDくじ引く...の繰り返し
 <details>
 <summary>（ランクマッチバグ使用）無限きのみ取得 自動化</summary>
 
-### 無限きのみ(ランクマ)
+## 無限きのみ(ランクマ)
 ランクマッチバグを使用してきのみを取得し続けます  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/infinity_berry_image_recog.PNG" width="720">
 
@@ -170,7 +170,7 @@ Switch側の本体設定で「インターネットで時間を合わせる」�
 <details>
 <summary>（ランクマッチバグ使用）シュートシティカフェ 自動化</summary>
 
-### 無限カフェ(ランクマ)
+## 無限カフェ(ランクマ)
 ランクマッチバグを使用してカフェバトルの自動化を行います  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/infinity_cafe_v0.PNG" width="720">
 
@@ -194,6 +194,62 @@ PPを回復しておく
 ### 動作
 マジカルシャインのデフォルトPPである10回の対戦を行う.  
 その後ポケモンセンターへ回復しに行き, 再び対戦...の繰り返し  
+
+</details>
+<br>
+
+
+<details>
+<summary>（ランクマッチバグ使用）羽取得 自動化</summary>
+
+## 無限羽回収(ランクマ)
+ランクマッチバグを使用して5番道路の橋の上の羽を回収します  
+[Moi-Poke様](https://github.com/Moi-poke)からの[PR #8](https://github.com/KawaSwitch/Poke-Controller/pull/8)で頂きました  
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/infinite_feather.png" width="720">
+
+### 前準備
+ランクマッチに一戦潜る(シングルorダブル)  
+Switch側の本体設定で「インターネットで時間を合わせる」を**OFF**にしておく.  
+
+Xメニューのタウンマップにカーソルを合わせておく  
+5番道路で自転車に乗っておく  
+
+### 動作
+5番道路の預かり屋へ移動（空を飛ぶ）  
+その後, 橋の上の羽を取得し時渡り, 預かり屋へ移動...の繰り返し  
+
+</details>
+<br>
+
+
+
+# 画像認識 必須 コマンド
+<br>
+
+<details>
+<summary>カセキポケモン 色違い厳選</summary>
+
+## カセキ色厳選(パッチラゴン/パッチルドン/ウオノラゴン/ウオチルドン)
+指定したカセキポケモンの色違いが出るまで化石を復元し続けます  
+v1.0リリース版以降はオプション機能を用いてコマンドを1つに統一予定  
+[Moi-Poke様](https://github.com/Moi-poke)からの[PR #8](https://github.com/KawaSwitch/Poke-Controller/pull/10)で頂きました  
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/fossil_shiny.png" width="720">
+
+### 前準備
+画像付きの[PR #8](https://github.com/KawaSwitch/Poke-Controller/pull/10)を要参照  
+
+下記準備後, レポートを書いておく(メニューからRボタンでカーソル位置不変)  
+- 厳選したい化石ポケモンのカセキを最低30個、残り全種のカセキを最低1個所持していること  
+- カセキ復元のウカッツの目の前にいる状態  
+- 手持ちが6体全て埋まっていて、ボックスを開いたときに空ボックスであること  
+  また、プラスボタンで技構成のあるステータス画面を表示するようにしておく  
+- メニューを開いたときのカーソル位置とポケモンの位置が写真の位置にあること  
+<img src="https://user-images.githubusercontent.com/59233665/72925649-64938680-3d96-11ea-938f-e67c21e1b0cc.png" width="720">  
+
+### 動作
+1ボックス分(30匹)の化石ポケモンを受け取る  
+ボックスを開いて色違いがいるかどうか確認し, 居なければリセット  
+色違いがいた瞬間にコマンドを終了する  
 
 </details>
 <br>
