@@ -174,8 +174,8 @@ PC側のCOMポート番号の確認をし, Poke-Controller側へ番号を設定�
     デフォルトではコントローラ画面用のコントローラ接続/解除が実行できます  
 
   - コマンドのReload  
-    Reloadボタンを押すことでPoke-Controllerを終了することなくコードの変更を適用できます  
-    コマンド作成時の調整などに便利な機能です  
+    ReloadボタンでPoke-Controllerを終了することなくコードの変更を適用できます  
+    コマンド作成時の調整などに便利な機能です([PR #11](https://github.com/KawaSwitch/Poke-Controller/pull/11))  
 
 - ログ表示  
   押下判定のあったボタン/コマンド内でprintされた内容を表示します  
