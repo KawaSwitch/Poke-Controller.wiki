@@ -4,42 +4,115 @@
 不具合や誤動作など何か問題があればお気軽に[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)までご連絡お願いいたします  
 また作成したコマンドを[プルリクエスト](https://github.com/KawaSwitch/Poke-Controller/pulls)してくださるのは大歓迎です  
 
-# 執筆途中...
+**<注意事項>**  
+**初回のマイコン差し込み時は何かボタンを押すなどしてコントローラ認識を行ってください**  
+<br>
 
+# 雛形
+## コマンド名
+コマンドの簡単な説明と代表的な画像を1枚  
+プルリクエストであれば製作者とプルリク番号を併記  
 
-# 現在のReadmeから移植
-整理して書き直します
+### オプション
+現在未実装 ver1.0以降  
+例: 繰り返し回数, 終了条件  
 
--------------
-- Python  
-  <画像認識なし/任意>  
-  - A連打  
-    MCU版と同じ  
-    <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/mash_a.PNG" width="720">
+### 前準備
+コマンドを実行する前に必要な動作  
+
+### 動作
+コマンドで行う具体的な動作と詳細な使い方  
+<br>
+
+# 画像認識なし/任意 コマンド
+キャプチャボードなし: 画像認識なしで実行  
+キャプチャボードあり: 画像認識ありのコードとして実行  
+画像認識へ移行するかどうかはコマンドの実装によって異なります  
+<br>
+
+<details>
+<summary>A連打</summary>
+
+### A連打
+Aボタンを等間隔で押下します  
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/mash_a.PNG" width="720">
+
+### 前準備
+特になし
+
+### 動作
+Aボタンを連打します  
+主に穴掘り兄弟での使用を想定  
+</details>
+
+<br>
+
+<details>
+<summary>リーグ自動周回</summary>
+
+## リーグ自動周回
+リーグを画像認識なしで周回します  
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/auto_league.PNG" width="720">
+
+### 前準備
+- 手持ちにザシアン1体のみを加える
+  - くちたけん を持たせる
+  - 技をアイアンヘッドのみ
+
+周回効率をあげるならば
+  - 攻撃上方補正の性格/ミント使用(推奨:いじっぱり)
+  - 攻撃に努力値を最大の252振る
+  - アイアンヘッドのPPを増やしておく
+
+リーグトーナメントの受付に話しかけれる状態にしておく  
+
+### 動作
+Aを数回連打した後にBを押下します  
+ザシアンがいない場合やより詳しい説明は[発案元](http://niwaka-syndrome.blog.jp/archives/20509394.html)を参考にしてください  
+</details>
+<br>
+
+<details>
+<summary>無限ワット取得 自動化(ランクマッチバグ使用)</summary>
+
+### 無限ワット(ランクマ)
+ランクマッチバグを使用してワットを自動で取得します    
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/inifinity_watt_automation.PNG" width="720">
+
+### 前準備
+ランクマッチに一戦潜る(シングルorダブル)  
+Switch側の本体設定で「インターネットで時間を合わせる」を**OFF**にしておく.  
+無限ワット対象の巣の200W/2000Wの光は消しておく.   
+レイドのある巣を選ぶ場合倒しておくかレイドの無い巣を選ぶ.  
+
+「ねがいのかたまり」を巣に投げてレポート書いた後, スタート  
+
+### 動作
+2000Wを取得→時渡り→ワット復活→2000Wを取得...の繰り返し  
+
+</details>
+<br>
+
+<details>
+<summary>無限IDくじ 自動化(ランクマッチバグ使用)</summary>
+
+### 無限IDくじ(ランクマ)
+ポケモンセンターのロトミのIDくじをランクマッチバグを使用して無限にひきます  
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/auto_idLottery.PNG" width="720">
+
+### 前準備
+ランクマッチに一戦潜る(シングルorダブル)  
+Switch側の本体設定で「インターネットで時間を合わせる」を**OFF**にしておく.  
     
-  - リーグ自動周回  
-    MCU版と同じ  
-    [発案元](http://niwaka-syndrome.blog.jp/archives/20509394.html) を要参照  
-    <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/auto_league.PNG" width="720">
+ポケモンセンターの機械(ロトミ)の話しかける位置に立つ  
+
+### 動作
+IDくじ引く→時渡り→IDくじ引く...の繰り返し  
+
+</details>
+<br>
   
-  - ワット自動化 高速化版(ランクマッチバグ使用)  
-    無限ワット対象の巣の200W/2000Wの光は消しておく.   
-    レイドのある巣を選ぶ場合倒しておくかレイドの無い巣を選ぶ.  
-    ランクマッチに一戦潜る(シングルorダブル)  
-    Switch側の本体設定で「インターネットで時間を合わせる」を**OFF**にしておく.  
-    
-    1: 「ねがいのかたまり」を巣に投げてレポート書いた後, 話しかけずに待機  
-    2: Startを押す  
-    <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/inifinity_watt_automation.PNG" width="720">
 
-  - IDくじ自動化(ランクマッチバグ使用)  
-    ランクマッチに一戦潜る(シングルorダブル)  
-    Switch側の本体設定で「インターネットで時間を合わせる」を**OFF**にしておく.  
-    
-    1: ポケモンセンターの機械(ロトミ)の話しかける位置に立つ  
-    2: Startを押す  
-    <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/auto_idLottery.PNG" width="720">
-    
   - きのみ自動化(ランクマッチバグ使用)  
     ランクマッチに一戦潜る(シングルorダブル)  
     Switch側の本体設定で「インターネットで時間を合わせる」を**OFF**にしておく.  
