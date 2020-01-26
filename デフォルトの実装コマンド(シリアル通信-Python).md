@@ -1,5 +1,8 @@
 デフォルトで使用できるシリアル通信用コマンドを掲載しています  
+コマンドの使用や自作コマンドの作成の際に参考にしてください  
+
 ここに掲載しているコマンドはすべて動作確認済みです  
+※端末や動作環境の違いによってコマンドのずれが起こる場合があります  
 
 不具合や誤動作など何か問題があればお気軽に[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)までご連絡お願いいたします  
 また作成したコマンドを[プルリクエスト](https://github.com/KawaSwitch/Poke-Controller/pulls)してくださるのは大歓迎です  
@@ -204,7 +207,7 @@ PPを回復しておく
 
 ## 無限羽回収(ランクマ)
 ランクマッチバグを使用して5番道路の橋の上の羽を回収します  
-[Moi-Poke様](https://github.com/Moi-poke)からの[PR #8](https://github.com/KawaSwitch/Poke-Controller/pull/8)で頂きました  
+[PR #8](https://github.com/KawaSwitch/Poke-Controller/pull/8)で頂きました  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/infinite_feather.png" width="720">
 
 ### 前準備
@@ -231,12 +234,12 @@ Xメニューのタウンマップにカーソルを合わせておく
 
 ## カセキ色厳選(パッチラゴン/パッチルドン/ウオノラゴン/ウオチルドン)
 指定したカセキポケモンの色違いが出るまで化石を復元し続けます  
-v1.0リリース版以降はオプション機能を用いてコマンドを1つに統一予定  
-[Moi-Poke様](https://github.com/Moi-poke)からの[PR #8](https://github.com/KawaSwitch/Poke-Controller/pull/10)で頂きました  
+[PR #10](https://github.com/KawaSwitch/Poke-Controller/pull/10)で頂きました  
+※v1.0リリース版以降はオプション機能を用いてコマンドを1つに統一予定  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/fossil_shiny.png" width="720">
 
 ### 前準備
-画像付きの[PR #8](https://github.com/KawaSwitch/Poke-Controller/pull/10)を要参照  
+画像付きの[PR #10](https://github.com/KawaSwitch/Poke-Controller/pull/10)を要参照  
 
 下記準備後, レポートを書いておく(メニューからRボタンでカーソル位置不変)  
 - 厳選したい化石ポケモンのカセキを最低30個、残り全種のカセキを最低1個所持していること  
@@ -251,5 +254,36 @@ v1.0リリース版以降はオプション機能を用いてコマンドを1つ
 ボックスを開いて色違いがいるかどうか確認し, 居なければリセット  
 色違いがいた瞬間にコマンドを終了する  
 
+</details>
+<br>
+
+
+<details>
+<summary>手持ち孵化</summary>
+
+## 固定数孵化(画像認識)
+手持ちのポケモンをすべて孵化します  
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/mash_a.PNG" width="720">
+
+### 前準備
+孵化したい卵の個数を手持ちにいれておく  
+ワイルドエリアの預かり屋へ移動した後, すぐ右側の草むらの無い広い箇所へ移動しておく  
+自転車へ乗っておく  
+
+### 動作
+ワイルドエリアをぐるぐる回り卵の「おや？」のメッセージを合図に孵化  
+これを手持ちすべての卵孵化まで繰り返す  
+5匹孵化したら終了ですがそれ以下の場合は手動でストップを押してください  
+</details>
+<br>
+
+
+<details>
+<summary>自動孵化 Experimental</summary>
+
+## 仮:自動孵化(画像認識)  
+自動で孵化および厳選作業を行います  
+
+準備中  
 </details>
 <br>
