@@ -158,6 +158,9 @@ is_go_back: 時を渡ったあと時間を戻す デフォルトはTrue
 
 
 # 繰り返し機構/チェックポイント
+**ver1.0-beta以前は明示的に以下のチェックポイントを挟む必要があります**  
+**ver1.0以降は内部で行っているのでdoメソッド内に書く必要はありません**  
+
 現在の実装ではコマンド実行中にストップを押してもシリアル通信や非同期処理のためにすぐには停止できない  
 コマンドを停止するには専用の関数をチェックポイントとして置く  
 この仕様は後のバージョンでは廃止するかもしれないが, 画像比較チェックポイントの導入に際して役割は残す予定
@@ -186,16 +189,6 @@ is_go_back: 時を渡ったあと時間を戻す デフォルトはTrue
 &nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.A, wait=1)`  
 &nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.B, wait=1)`  
 1秒ごとにA, A, Bを押下した後, ストップ要求が無ければ繰り返し, 要求があれば終了する  
-
-`while self.checkIfAlive():`  
-&nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.A, wait=1)`  
-&nbsp;&nbsp;&nbsp;&nbsp;`if not self.checkIfAlive(): return`  
-&nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.A, wait=2)`  
-&nbsp;&nbsp;&nbsp;&nbsp;`if not self.checkIfAlive(): return`  
-&nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.B, wait=3)`  
-A押下し1秒後ストップ要求の確認, A押下し2秒後ストップ要求の確認...   
-このように1行ずつ確認を行うと即座に終了できるが, その分見にくくなるのと動作の重さに繋がってしまう  
-この煩わしさの解消(ストップ要求の監視機能)はいずれ対応予定です  
 
 <br>  
 
