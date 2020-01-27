@@ -21,8 +21,8 @@ Arduino UNO R3であればatmega16u2となります
 ### 1. Poke-Controllerをダウンロードしておく  
 [Poke-Controllerの使い方](https://github.com/KawaSwitch/Poke-Controller/wiki/Poke-Controller%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)にて説明しています  
 
-### 2. dfu-programmer.exeを配置する  
-ダウンロードし展開したdfu-programmer.exeをPoke-Controllerのフォルダ内に置く  
+### 2. Joystick.hex, dfu-programmer.exeを配置する  
+ダウンロードし展開したJoystick.hexとdfu-programmer.exeをPoke-Controllerのフォルダ内に置く  
 ※説明を簡単にするためにここに置いています  
 ![dfu-programmer.exe](https://user-images.githubusercontent.com/41296626/72900979-39943d00-3d6c-11ea-843f-86c6f4898955.PNG)  
 
