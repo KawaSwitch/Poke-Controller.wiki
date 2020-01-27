@@ -64,13 +64,14 @@ Aを数回連打した後にBを押下します
 ## 無限ワット
 ランクマッチバグを使用**せずに**ワットを自動で取得します  
 ランクマッチバグを使用したものにくらべて低速ですがランクマッチへ潜る必要がありません  
-<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/inifinity_watt_automation.PNG" width="720">
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/infinity_watt.png" width="720">
 
 ### 前準備
 Switch側の本体設定で「インターネットで時間を合わせる」を**ON**にしておく.  
+(Python版はOFFなので特に注意)  
+
 無限ワット対象の巣の200W/2000Wの光は消しておく.   
 レイドのある巣を選ぶ場合倒しておくかレイドの無い巣を選ぶ.  
-
 「ねがいのかたまり」を巣に投げてレポート書いた後, スタート  
 
 ### 動作
