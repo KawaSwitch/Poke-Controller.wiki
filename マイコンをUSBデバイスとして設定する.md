@@ -13,6 +13,7 @@ OSが違う方は適宜読み替えてください
 [リリースページ](https://github.com/KawaSwitch/Poke-Controller/releases)の最新版のAssets欄から"Joystick.hex"をダウンロードできます  
 - dfu-programmer  
 [ここ](https://sourceforge.net/projects/dfu-programmer/files/dfu-programmer/0.7.0/)からダウンロードできます  
+ダウンロード後は展開してdfu-programmer.exeのみ使います  
 
 書き込むマイコンの名称を把握しておく  
 Arduino UNO R3であればatmega16u2となります  
@@ -22,7 +23,7 @@ Arduino UNO R3であればatmega16u2となります
 [Poke-Controllerの使い方](https://github.com/KawaSwitch/Poke-Controller/wiki/Poke-Controller%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)にて説明しています  
 
 ### 2. Joystick.hex, dfu-programmer.exeを配置する  
-ダウンロードし展開したJoystick.hexとdfu-programmer.exeをPoke-Controllerのフォルダ内に置く  
+ダウンロードしたJoystick.hexとdfu-programmer.exeをPoke-Controllerのフォルダ内に置く  
 ※説明を簡単にするためにここに置いています  
 ![dfu-programmer.exe](https://user-images.githubusercontent.com/41296626/72900979-39943d00-3d6c-11ea-843f-86c6f4898955.PNG)  
 
