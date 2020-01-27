@@ -91,7 +91,7 @@ Aを数回連打した後にBを押下します
 
 ## 無限ワット(ランクマ)
 ランクマッチバグを使用してワットを自動で取得します    
-<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/inifinity_watt_automation.PNG" width="720">
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/infinity_watt.png" width="720">
 
 ### 前準備
 ランクマッチに一戦潜る(シングルorダブル)  
@@ -232,7 +232,7 @@ Xメニューのタウンマップにカーソルを合わせておく
 - 手持ちが6体全て埋まっていて、ボックスを開いたときに空ボックスであること  
   また、プラスボタンで技構成のあるステータス画面を表示するようにしておく  
 - メニューを開いたときのカーソル位置とポケモンの位置が写真の位置にあること  
-<img src="https://user-images.githubusercontent.com/59233665/72925649-64938680-3d96-11ea-938f-e67c21e1b0cc.png" width="720">  
+<img src="https://user-images.githubusercontent.com/59233665/72925649-64938680-3d96-11ea-938f-e67c21e1b0cc.png" width="480">  
 
 ### 動作
 1ボックス分(30匹)の化石ポケモンを受け取る  
@@ -248,7 +248,7 @@ Xメニューのタウンマップにカーソルを合わせておく
 
 ## 固定数孵化(画像認識)
 手持ちの卵をすべて孵化します  
-<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/mash_a.PNG" width="720">
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/count_hatching.png" width="720">
 
 ### 前準備
 - 孵化したい卵を手持ちにいれておく  
@@ -269,21 +269,25 @@ Xメニューのタウンマップにカーソルを合わせておく
 ## 仮:自動孵化(画像認識)  
 自動で孵化および厳選作業を行います  
 孵化歩数の設定は必要ありません  
+<img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/egg_notice.png" width="720">
 
 ### 前準備  
-- ボックス内においてプラスボタンでステータス画面を技表示にしておく
-- 空にしたボックスを選択した状態で終了
+- ボックス内においてプラスボタンでステータス画面を技表示にしておく  
+- 空にしたボックスを選択した状態で終了  
 - 手持ちポケモンを1匹(特性:ほのおのからだ を推奨)にしておく  
-![pkmn]()
-
+  - <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/box_empty_and_show_moves.png" width="480">  
+<br>
+  
 - ワイルドエリアのハシノマ原っぱの預かり屋が首をかしげている状態
 - 自転車へ乗っておく  
-![head_tilt]()
-
+  - <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/head_tilt_msg.png" width="480">  
+<br>
+  
 - メニューの「タウンマップ」の右側に「ポケモン」を移動しておく(Yボタンで移動可能)  
-![menu]()
+  - <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/menu_place_map_pokemon.png" width="480">  
+<br>
 
-この状態でタウンマップを開きワイルドエリアのハシノマ原っぱへ移動する  
+上の準備を行った後, タウンマップを開きワイルドエリアのハシノマ原っぱへ移動する  
 移動した後は一切操作せず, コマンドをスタートする  
 
 ### 動作  
