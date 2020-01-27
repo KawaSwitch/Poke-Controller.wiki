@@ -35,7 +35,7 @@ Aボタンを連打します
 <details>
 <summary>リーグ自動周回</summary>
 
-## リーグ自動周回
+## リーグ自動
 リーグを画像認識なしで周回します  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/auto_league.PNG" width="720">
 
@@ -61,7 +61,7 @@ Aを数回連打した後にBを押下します
 <details>
 <summary>無限ワット取得 自動化</summary>
 
-## 無限ワット(ランクマ)
+## 無限ワット
 ランクマッチバグを使用**せずに**ワットを自動で取得します  
 ランクマッチバグを使用したものにくらべて低速ですがランクマッチへ潜る必要がありません  
 <img src="https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/Commands/inifinity_watt_automation.PNG" width="720">
