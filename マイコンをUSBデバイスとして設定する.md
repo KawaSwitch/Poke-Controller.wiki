@@ -15,8 +15,14 @@ OSが違う方は適宜読み替えてください
 [ここ](https://sourceforge.net/projects/dfu-programmer/files/dfu-programmer/0.7.0/)からダウンロードできます  
 ダウンロード後は展開してdfu-programmer.exeのみ使います  
 
-書き込むマイコンの名称を把握しておく  
+書き込むマイコンのMCUの名称を把握しておく  
 Arduino UNO R3であればatmega16u2となります  
+
+**注意**  
+使用するマイコンのMCUがatmega16u2でない場合は自分でJoystick.hexを作成してください  
+作成の仕方はこのページの一番下のセクションに記述しています  
+
+<br>
 
 # 手順  
 ### 1. Poke-Controllerをダウンロードしておく  
@@ -80,17 +86,19 @@ USB接続を外しても内容は消えないので安心してください
 
 <br>
 
-## マイコンプログラム作成とJoystick.hexファイルの作成方法について
+## マイコンプログラム作成とJoystick.hexファイルの作成方法について  
 デフォルトMCUコマンドとデフォルト/自作Pythonコマンドを使うのであれば上記の方法でOKです  
 
 MCUプログラムを追加して使用したい場合は, 自分でこのファイルを作成して書き込む必要があります  
+また, MCUがATmega16U2でない場合も同様です  
+
 自分でmakeして.hexを生成したい場合は以下の記事を参考にしてみてください  
 [Issue](https://github.com/KawaSwitch/Poke-Controller/issues)で質問してもらえれば分かる範囲で回答いたします  
 
 [Windowsで.hexファイルを作成する](https://note.com/gamewagashi/n/n2ffdc55cd347) by ゲーム好きの和菓子 様  
 (最終アクセス日: 2020/01/24)  
 
-また, make時にエラーが出ることがあるのでその際は以下のIssueも参考にしてください  
+make時にエラーが出ることがあるのでその際は以下のIssueも参考にしてください  
 - ['clock_div_1' undeclared (first use in this function) のようなエラーがmake時に表示される](https://github.com/KawaSwitch/Poke-Controller/issues/1)  
 - [make時にCan't create obj/Joystick.oと出る](https://github.com/KawaSwitch/Poke-Controller/issues/2)  
 - [make時に [OBJCPY] : Extracting EEP file data from "Joystick.elf" 途中でエラー](https://github.com/KawaSwitch/Poke-Controller/issues/3)  
