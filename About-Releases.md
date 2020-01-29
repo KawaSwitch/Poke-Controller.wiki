@@ -5,19 +5,37 @@
 See details at [Release Page](https://github.com/KawaSwitch/Poke-Controller/releases)   
 追加要望やバグ報告等は[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)へお願いします  
 
-# Future Releases
-## v1.0 ~
+# Future Releases  
+## v1.0
 pre-Release +  
-卵自動孵化 画像認識  
-コマンドのオプション機能  
-OCR(文字認識)  
-コマンド追加/改良  
+- コマンド記述時の停止メソッド(checkIfAlive等)の廃止  
+- 実行時Reload機能([PR #11](https://github.com/KawaSwitch/Poke-Controller/pull/11))  
+- コマンドのオプション機能（未）  
+繰り返し回数や終了条件, その他コマンド特有のオプションをスタート時に別ウィンドウで設定  
+- コマンド管理法変更（未）  
+pythonファイル形式で特定ディレクトリに分割保存  
+主にローカルでの微調整やコマンド管理を行いやすくするため  
+
+その他細かなバグ修正/改良  
+
+## v1.0 minor upgrades
+- 卵自動孵化 画像認識 改良  
+- OCR(文字認識)機能 追加/改良  
+とりあえずはtesseractのデフォルトデータを使用予定  
+- 画像認識機能 改良  
+既存画像認識の補助メソッドなど  
+- コマンド 追加/改良  
 
 ## v2.0  
-コマンド記録機能(マクロ)  
-特徴量マッチング  
-コマンド追加/改良  
+- 操作記録機能(マクロ)  
+記録期間内の操作の再現と可視化  
+- MCUコマンド生成とmake/書き込み  
+pythonで記述/動作チェックして変換&書き込む構想  
+ループをサポートし変数は多分サポートしない  
+- Twitterとの連携(通知/操作など)  
+通知やツイートに対する操作などを連携するメソッドの提供  
+- 特徴量マッチング  
+- コマンド 追加/改良  
 
-## v2.0 ~
-Pythonコマンド作成 GUI化  
-PythonコマンドのMCU変換  
+## 未定  
+- Pythonコマンド作成 GUI化  
