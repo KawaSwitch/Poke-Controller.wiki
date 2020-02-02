@@ -7,6 +7,9 @@ See details at [Release Page](https://github.com/KawaSwitch/Poke-Controller/rele
 
 # Future Releases  
 ## v1.0
+**Release Date: 2月最終週～3月前半**  
+卒論関係で一旦開発頻度が大幅に減ります  
+
 pre-Release +  
 - コマンド記述時の停止メソッド(checkIfAlive等)の廃止  
 - 実行時Reload機能([PR #11](https://github.com/KawaSwitch/Poke-Controller/pull/11))  
