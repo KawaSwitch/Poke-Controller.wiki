@@ -144,6 +144,7 @@ PC側のCOMポート番号の確認をし, Poke-Controller側へ番号を設定�
     - Camera ID  
     - FPS  
     - COM Port番号（正常に接続できた場合）  
+    - Show Realtime / Show Serial / Use Keyboard のチェック状態  
 
   現在は以上の設定値のみ  
 
