@@ -1,6 +1,7 @@
 # Versions
 2020/01/09 **v1.0-alpha**  
-2020/01/24 **v1.0-beta**
+2020/01/24 **v1.0-beta**  
+2020/02/10 **v1.0-beta-2**  
 
 See details at [Release Page](https://github.com/KawaSwitch/Poke-Controller/releases)   
 追加要望やバグ報告等は[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)へお願いします  
@@ -11,11 +12,9 @@ See details at [Release Page](https://github.com/KawaSwitch/Poke-Controller/rele
 卒論関係で一旦開発頻度が大幅に減ります  
 
 pre-Release +  
-- コマンド記述時の停止メソッド(checkIfAlive等)の廃止  
-- 実行時Reload機能([PR #11](https://github.com/KawaSwitch/Poke-Controller/pull/11))  
 - コマンドのオプション機能（未）  
 繰り返し回数や終了条件, その他コマンド特有のオプションをスタート時に別ウィンドウで設定  
-- コマンド管理法変更（未）  
+- コマンド管理法変更（PR [#12](https://github.com/KawaSwitch/Poke-Controller/pull/12)として実装中）  
 pythonファイル形式で特定ディレクトリに分割保存  
 主にローカルでの微調整やコマンド管理を行いやすくするため  
 
