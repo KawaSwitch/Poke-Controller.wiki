@@ -6,7 +6,7 @@
 See details at [Release Page](https://github.com/KawaSwitch/Poke-Controller/releases)   
 追加要望やバグ報告等は[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)へお願いします  
 
-# Future Releases  
+# Roadmap  
 ## v1.0
 **Release Date: 2月最終週～3月前半**  
 卒論関係で一旦開発頻度が大幅に減ります  
@@ -14,7 +14,7 @@ See details at [Release Page](https://github.com/KawaSwitch/Poke-Controller/rele
 pre-Release +  
 - コマンドのオプション機能（未）  
 繰り返し回数や終了条件, その他コマンド特有のオプションをスタート時に別ウィンドウで設定  
-- コマンド管理法変更（PR [#12](https://github.com/KawaSwitch/Poke-Controller/pull/12)として実装中）  
+- コマンド管理法変更（PR [#12](https://github.com/KawaSwitch/Poke-Controller/pull/12)）  
 pythonファイル形式で特定ディレクトリに分割保存  
 主にローカルでの微調整やコマンド管理を行いやすくするため  
 
