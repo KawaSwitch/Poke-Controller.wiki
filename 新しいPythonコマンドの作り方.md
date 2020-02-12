@@ -8,7 +8,89 @@ pythonのコマンド作成について掲載していきます
 <br>
 
 <details>
-<summary>ver 1.0-beta 以降</summary>
+<summary>ver 1.0（リリース版） 以降</summary>
+
+## 追加場所
+- Poke-Controller/SerialController/Commands/PythonCommands/  
+
+下図のように, 使用するpythonファイルをこのディレクトリ(フォルダ)内に配置します  
+中に新しくディレクトリを作成し階層構造を作って配置しても構いません  
+
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/PythonCommandHowTo/command_file_location.PNG)
+
+## 追加方法
+**1. （新しくpythonファイルを作成する場合）設定用コードを追加**  
+
+新しくファイルを作成（Windowsで説明していますがどのOSでも同じ）  
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/PythonCommandHowTo/new_command_howto_1.PNG)
+
+作成した"[好きな名前].py"の先頭に以下のコードを追加  
+```
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+from Commands.PythonCommandBase import PythonCommand, ImageProcPythonCommand
+from Commands.Keys import KeyPress, Button, Direction, Stick
+```
+
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/PythonCommandHowTo/new_command_howto_2.PNG)
+
+**2. 1つのコマンドにつき次のクラスを1つ追加**  
+
+画像認識を用いるかどうかで少しコードが変わるので注意  
+それぞれに合わせて1つテンプレートを選んでコピペしてください  
+
+画像認識なしコマンドのテンプレート  
+```
+class Sample(PythonCommand):
+	NAME = ''
+
+	def __init__(self):
+		super().__init__()
+
+	def do(self):
+		pass
+```
+
+画像認識使用コマンドのテンプレート  
+```
+class Sample(ImageProcPythonCommand):
+	NAME = ''
+
+	def __init__(self, cam):
+		super().__init__(cam)
+
+	def do(self):
+		pass
+```
+
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/PythonCommandHowTo/new_command_howto_3.PNG)
+
+**3. コマンドごとの名前を設定**  
+テンプレートの変更は次の2ヵ所
+- クラス名の"Sample" → python側での区別用  
+同ファイル内で重複していなければ何でも構いません  
+- クラス変数NAMEの値 → 表示画面での名前  
+NAMEの値が空であれば表示されません  
+
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/PythonCommandHowTo/new_command_howto_4.PNG)
+
+**3'. (確認)ラジオボタンをPythonに切り換え, コンボボックスの中に作成したコードがある**  
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/PythonCommandHowTo/new_command_howto_5.PNG)  
+
+**4. クラス内のdoメソッド内にコードを書いていく**  
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/PythonCommandHowTo/new_command_howto_6.PNG)  
+
+## ファイルの区切り方について  
+1つのファイルに複数のクラス(=コマンド)を定義できます  
+また, 新しくディレクトリを作成して区切ることも可能  
+区切り方のルールは無いので自分が分かりやすいように整理してください  
+
+</details>
+<br>
+
+<details>
+<summary>ver 1.0-beta / 1.0-beta2</summary>
 
 ## 追加場所
 - 実際のマクロコードの編集/ウィンドウ上でのコマンド名の編集  
