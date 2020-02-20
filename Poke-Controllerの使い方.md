@@ -16,11 +16,23 @@ Poke-Controllerを動かすまでの準備と各種機能について説明し�
 - 安定版  
 [リリースページ](https://github.com/KawaSwitch/Poke-Controller/releases)から  
 2020/1/22現在は正式なリリースは無くPreRelease版しかありませんので最新版の取得をおすすめします  
+<br>
 
 **<git使用>**  
 
 gitのcloneコマンドを用いてクローンする  
 `git clone https://github.com/KawaSwitch/Poke-Controller.git`  
+
+<details>
+<summary>自分で.hexファイルを作成する場合はこちら</summary>
+
+clone時に--recursiveを付与することでmake用のLUFAが付いてきます  
+`git clone --recursive https://github.com/KawaSwitch/Poke-Controller.git`  
+
+もしくは自分でリポジトリから最新版なりを配置
+
+</details>
+<br>
 
 更新の取得  
 `git pull origin master`  
