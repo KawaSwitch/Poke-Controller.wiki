@@ -30,7 +30,7 @@ pythonのコマンド作成について掲載していきます
 # -*- coding: utf-8 -*-
 
 from Commands.PythonCommandBase import PythonCommand, ImageProcPythonCommand
-from Commands.Keys import KeyPress, Button, Direction, Stick
+from Commands.Keys import KeyPress, Button, Hat, Direction, Stick
 ```
 
 ![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/PythonCommandHowTo/new_command_howto_2.PNG)
