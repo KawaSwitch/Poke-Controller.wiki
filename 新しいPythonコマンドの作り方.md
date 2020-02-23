@@ -8,7 +8,7 @@ pythonのコマンド作成について掲載していきます
 <br>
 
 <details>
-<summary>ver 1.0（リリース版） 以降</summary>
+<summary>ver 1.0-beta3 以降</summary>
 
 ## 追加場所
 - Poke-Controller/SerialController/Commands/PythonCommands/  
@@ -151,7 +151,6 @@ Poke-Controller/SerialController/Window.py
 使える関数はボタン/移動(同時押し対応)や画像認識などです  
 関数のリファレンス的なものは[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89_%E4%BD%9C%E6%88%90How_to)に置きます  
 
-またpythonはプログラミング言語なので, 数回の部分的な繰り返しや画像処理の結果から分岐させたりなどもお手の物です  
-今現在はコードが少ないですがどんどん更新してリリースしていきます  
+またpython言語により, 繰り返しや画像処理の結果から分岐させたりなども簡単に達成できます    
 作ったコードを[プルリクエスト](https://github.com/KawaSwitch/Poke-Controller/pulls)で送ってもらうのは大歓迎です  
 要望があれば[Issue](https://github.com/KawaSwitch/Poke-Controller/issues)などへお願いします  
