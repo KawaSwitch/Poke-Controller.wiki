@@ -13,6 +13,10 @@ wait: 押下後に待つ時間[秒] デフォルトは0.1
 
 使用可能ボタン一覧  
 `ボタン: A, B, X, Y, L, R, ZL, ZR, MINUS, PLUS, LCLICK, RCLICK, HOME, CAPTURE`  
+
+`HAT(十字キー): Hatクラス`  
+&nbsp;&nbsp;&nbsp;&nbsp;`Hat.TOP/RIGHT/BTM/LEFT/TOP_RIGHT/BTM_RIGHT/BTM_LEFT/TOP_LEFT`  
+
 `方向: Directionクラス`  
 &nbsp;&nbsp;&nbsp;&nbsp;`8方向: Direction.UP/RIGHT/DOWN/LEFT/UP_RIGHT/DOWN_RIGHT/DOWN_LEFT/UP_LEFT, Direction.R_UP/...`  
 &nbsp;&nbsp;&nbsp;&nbsp;`任意方向: Direction(Stick.LEFT/Stick.RIGHT, '角度'[°])`  
@@ -70,16 +74,15 @@ wait_time: 待つ時間[秒]
 
 ## hold, holdEnd
 buttons: ホールド/ホールド解除するボタン  
+wait: 押下後に待つ時間[秒] デフォルトは0.1  
 
 使用可能ボタン一覧は上の関数と同じ  
 指定のボタンをholdメソッド実行からholdEndメソッド実行まで押し続けます  
 ボタンを押しっぱなし/方向キーを倒しっぱなしにしながら他のボタンを押下したいときに使います  
 
 **使用例**  
-`self.hold(Direction.UP)`  
-`self.wait(1)`  
-`self.press(Button.A)`  
-`self.wait(1)`  
+`self.hold(Direction.UP, wait=1)`  
+`self.press(Button.A, wait=1)`  
 `self.holdEnd(Direction.UP)`  
 上方向に倒しっぱなしにして1秒後にAボタンを押下し, その1秒後に上方向の入力を終わる  
 
