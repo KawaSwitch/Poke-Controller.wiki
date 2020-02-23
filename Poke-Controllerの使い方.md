@@ -7,15 +7,17 @@ Poke-Controllerを動かすまでの準備と各種機能について説明し�
 以下のいずれかの方法で行えます  
 
 **<直接ダウンロード>**  
+- 安定版  
+[リリースページ](https://github.com/KawaSwitch/Poke-Controller/releases)からAssets内のPoke-Controller.zipを取得  
+zipファイルを解凍しておいてください  
+こちらを選択した場合は**pythonの環境構築が不要**なので本手順の4番へ  
+Windows OSの場合, かつ最新版の取得が必要でない場合はこちらがお勧めです  
+※Windows OSでない場合はAssets内のSource code.zipを取得して本手順の2番へ  
 
 - 最新版  
 [ホーム](https://github.com/KawaSwitch/Poke-Controller)から以下のように取得  
 ![Home](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/github_home_marked.PNG)  
 ![Download ZIP](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/Wiki/github_home_zip_download_marked.png)  
-
-- 安定版  
-[リリースページ](https://github.com/KawaSwitch/Poke-Controller/releases)から  
-2020/1/22現在は正式なリリースは無くPreRelease版しかありませんので最新版の取得をおすすめします  
 <br>
 
 **<git使用>**  
@@ -36,8 +38,6 @@ clone時に--recursiveを付与することでmake用のLUFAが付いてきま�
 
 更新の取得  
 `git pull origin master`  
-
-現在はmasterブランチを主軸に開発していますが, のちにdevelopブランチに移行予定  
 <br>
 
 ## 2. python3を実行できるようにする
@@ -81,6 +81,8 @@ Windowsのみ
 <br>
 
 ## 5. Poke-Controllerを実行する
+※手順1で安定版を取得した方はPoke-Controller/SerialController/Window.exeから実行できます  
+
 Window.pyというファイルを実行することでウィンドウが開きます  
 
 `cd [Poke-Controllerまでのパス]\Poke-Controller\SerialController`  
