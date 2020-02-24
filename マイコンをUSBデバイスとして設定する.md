@@ -38,6 +38,8 @@ Arduino UNO R3であればatmega16u2となります
 1. Poke-Controllerフォルダ内で何も選択していない状態で"Shiftキー"を押しながら右クリック  
 2. "PowerShellウィンドウをここで開く"をクリックして開く  
 
+![powershell](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/power_shell.PNG)  
+
 もしくは...  
 上記の[Poke-Controllerの使い方](https://github.com/KawaSwitch/Poke-Controller/wiki/Poke-Controller%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)ではAnaconda Promptを導入しているのでこれでも大丈夫です  
 この場合, Poke-Controllerディレクトリまで`cd`コマンドで移動しておいてください  
@@ -50,8 +52,10 @@ Arduino UNO R3であればatmega16u2となります
 USBでPCに接続したら, 2秒ほど待ってジャンパワイヤを外しショートを解除する  
 dfuモードに入れたかどうかは次のコマンド実行時の返答で判断できます  
 
-`dfu-programmer.exe [マイコン名] erase`  
-(シェルによっては `./dfu-programmer.exe [マイコン名] erase`)  
+`.\dfu-programmer.exe [マイコン名] erase`  
+(日本語環境では`\`は`￥`と表記されます)  
+
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/dfu_powershell_how1.PNG)  
 
 **[返答1]**  
 `dfu-programmer: no device present.`  
@@ -77,6 +81,8 @@ dfuモードに入れたかどうかは次のコマンド実行時の返答で�
 `dfu-programmer.exe [マイコン名] erase` (5で実行していなかったら)  
 `dfu-programmer.exe [マイコン名] flash Joystick.hex`  
 `dfu-programmer.exe [マイコン名] reset`  
+
+![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/dfu_powershell_how2.PNG)  
 
 2番目実行時に Success の文字が出ていれば成功です  
 3番目は安全に取り外すためのおまじないとして実行することをお勧めします  
