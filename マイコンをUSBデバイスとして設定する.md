@@ -78,9 +78,9 @@ dfuモードに入れたかどうかは次のコマンド実行時の返答で�
 ### 6. 次のコマンドを順番に実行していく  
 1行ずつ下記コマンドを実行してください
 
-`dfu-programmer.exe [マイコン名] erase` (5で実行していなかったら)  
-`dfu-programmer.exe [マイコン名] flash Joystick.hex`  
-`dfu-programmer.exe [マイコン名] reset`  
+`.\dfu-programmer.exe [マイコン名] erase` (5で実行していなかったら)  
+`.\dfu-programmer.exe [マイコン名] flash .\Joystick.hex`  
+`.\dfu-programmer.exe [マイコン名] reset`  
 
 ![](https://github.com/KawaSwitch/Poke-Controller/blob/photo/photos/dfu_powershell_how2.PNG)  
 
