@@ -20,6 +20,7 @@ wait: 押下後に待つ時間[秒] デフォルトは0.1
 `方向: Directionクラス`  
 &nbsp;&nbsp;&nbsp;&nbsp;`8方向: Direction.UP/RIGHT/DOWN/LEFT/UP_RIGHT/DOWN_RIGHT/DOWN_LEFT/UP_LEFT, Direction.R_UP/...`  
 &nbsp;&nbsp;&nbsp;&nbsp;`任意方向: Direction(Stick.LEFT/Stick.RIGHT, '角度'[°])`  
+&nbsp;&nbsp;&nbsp;&nbsp;`任意方向: Direction(Stick.LEFT/Stick.RIGHT, ('x方向', 'y方向')) # from 0 to 255`  
 
 ボタン複数押下や左右スティック同時押しの際はリスト形式で入力  
 <br>  
