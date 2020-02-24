@@ -53,6 +53,16 @@ UVC対応なので別途ソフトが要らずお手軽に使えます
 ただキャプチャボードの中では安いものなので遅延等気になる方は別のものをお勧めします  
 <br>
 
+
+準備物と使用できる機能の表を用意しました  
+マイコンのみの場合はGUIによる操作はできません  
+
+|      |  MCUコマンド  | GUIコマンド切替 |   Pythonコマンド<br>(画像認識なし)   |  Pythonコマンド<br>(画像認識あり)  |
+| ---- | ---- | ---- | ---- | ---- |
+| マイコン  |  〇  |  ×  |  ×  |  ×  |
+| 上記+シリアル変換器  |  〇  |  〇  |  〇  |  ×  |
+| 上記+キャプチャボード |  〇  |  〇  |  〇  |  〇  |
+
 ---
 
 以下これらを用いて準備/実行を行います  
@@ -63,13 +73,9 @@ UVC対応なので別途ソフトが要らずお手軽に使えます
 [デフォルトコマンドの確認](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%81%AE%E5%AE%9F%E8%A3%85%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)  
 
 ## 自分で新しいコマンド(Python)を作成する  
-[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E6%96%B0%E3%81%97%E3%81%84Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)  
-
-## コマンド作成How to  
-[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89_%E4%BD%9C%E6%88%90How_to)  
-
-## 画像認識処理を用いたコマンドを作成する  
-[ここ](https://github.com/KawaSwitch/Poke-Controller/wiki/%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98%E3%81%A8%E3%81%AF)  
+[新しいPythonコマンドの作り方](https://github.com/KawaSwitch/Poke-Controller/wiki/%E6%96%B0%E3%81%97%E3%81%84Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)  
+[Pythonコマンド用リファレンス](https://github.com/KawaSwitch/Poke-Controller/wiki/Python%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89_%E4%BD%9C%E6%88%90How_to)  
+[画像認識機能の概要](https://github.com/KawaSwitch/Poke-Controller/wiki/%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98%E3%81%A8%E3%81%AF) ← 途中  
 
 ## それ以外  
 [シリアルデータの中身について](https://github.com/KawaSwitch/Poke-Controller/wiki/%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
