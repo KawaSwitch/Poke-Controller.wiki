@@ -11,7 +11,8 @@ See details at [Release Page](https://github.com/KawaSwitch/Poke-Controller/rele
 最新版の進捗の詳細は[Project](https://github.com/KawaSwitch/Poke-Controller/projects)を参照してください  
 
 ## v1.0
-**Release Date: 2月最終週～3月前半**  
+~**Release Date: 2月最終週～3月前半**~  
+個人的な事情により大幅に遅れていますが, 更新予定.
 
 pre-Release +  
 - コマンドのオプション機能（未）  
