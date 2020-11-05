@@ -123,7 +123,7 @@ PokeController/SerialController/Template/
 どうぐを手に入れたらAボタンを押して, 1秒間待機  
 'dougu_to_bag.png'は「どうぐポケットに しまった」の画像とする  
 
-`if not self.isContainTemplate('normal_Skwovet_hatching.png', 0.7, True)`  
+`if not self.isContainTemplate('normal_Skwovet_hatching.png', 0.7, False)`  
 &nbsp;&nbsp;&nbsp;&nbsp;`self.press(Button.A, wait=1)`  
 &nbsp;&nbsp;&nbsp;&nbsp;`self.finish()`  
 通常色のホシガリスでなかったら(=色違い)だったらAボタンを押して1秒間待機したあと終了する  
