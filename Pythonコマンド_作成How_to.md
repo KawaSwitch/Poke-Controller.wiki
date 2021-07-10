@@ -128,7 +128,24 @@ PokeController/SerialController/Template/
 &nbsp;&nbsp;&nbsp;&nbsp;`self.finish()`  
 通常色のホシガリスでなかったら(=色違い)だったらAボタンを押して1秒間待機したあと終了する  
 'normal_Skwovet_hatching.png'は通常色のホシガリスの孵化画像とする  
- 
+<br>  
+  
+## saveCapture
+name: 保存ファイル名（指定が無ければ現在時刻）  
+
+このメソッドが呼ばれた時点での画像キャプチャを.png形式でローカルに保存します  
+同ファイル名の画像がすでに存在する場合は, 上書きされるので注意
+引数でのファイル名の指定が無ければ現在時刻をファイル名とします  
+  
+画像キャプチャの保存先は  
+PokeController/SerialController/Captures/    
+
+**使用例**  
+`if self.isContainTemplate('shiny_mark.png', 0.7)`  
+&nbsp;&nbsp;&nbsp;&nbsp;`self.saveCapture('shiny_found')`  
+色違いのポケモンであれば, その時点のキャプチャ画像を"shiny_found.png"として保存する  
+'shiny_mark.png'は色違いマークの画像とする  
+  
 <br>  
 
 
@@ -146,6 +163,7 @@ wait: 押下後に待つ時間[秒] デフォルトは0.1
 **使用例**  
 `self.pressRep(Button.B, 5, interval=2)`  
 Bボタンを2秒ごとに5回押下する  
+<br>  
 
 ## timeLeap
 is_go_back: 時を渡ったあと時間を戻す デフォルトはTrue  
